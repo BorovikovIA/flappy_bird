@@ -15,7 +15,7 @@ Game::Game()
 
 void Game::run() {
     field.draw();
-    printw("Press any button for start\n");
+    printw("Press any button to start\n");
     getch();
     nodelay(stdscr, TRUE);
     while (!game_over) {

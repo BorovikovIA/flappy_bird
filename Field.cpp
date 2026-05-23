@@ -71,8 +71,8 @@ void Field::draw() {
     };
 
     printw("FLAPPY BIRD 1.0\n");
-    printw("Press SPASE for jump\n");
-    printw("Press Q for exit\n");
+    printw("Press SPASE to jump\n");
+    printw("Press Q to exit\n");
 
     printw("+");
     for (int x = 0; x < width; x++) printw("-");
